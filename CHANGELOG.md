@@ -1,5 +1,9 @@
 # Django Docs Changelog
 
+## [1.2.1] - {PR_MERGE_DATE}
+
+- Fixed background documentation refresh failing by skipping failure toasts when the Toast API is unavailable
+
 ## [1.2.0] - {PR_MERGE_DATE}
 
 - Improved search results by adding section headings to the search index
